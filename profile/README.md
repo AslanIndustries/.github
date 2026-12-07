@@ -1,4 +1,4 @@
-# 6517 Industries
+# Aslan Industries
 
 Building to $1B as a solo founder, powered by AI.
 
@@ -8,9 +8,9 @@ This organization is where I build public infrastructure, developer tools, and A
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [aishe](https://github.com/billiondollarsolo/aishe) | AI Shell - like ZSH, but with AI built into the core. | Rust |
+| [aishe](https://github.com/aslanindustries/aishe) | AI Shell - like ZSH, but with AI built into the core. | Rust |
 
 ## Follow Along
 
-- X: [@6517Industries](https://x.com/6517Industries)
+- X: [@AslanInd](https://x.com/AslanInd)
 - Founder: [@mjtechguy](https://github.com/mjtechguy)
